@@ -27,7 +27,7 @@ Design a system that transmits information reliably over a noisy channel (e.g., 
 
 | Name | Role / Contributions | GitHub / Contact |
 | :--- | :--- | :--- |
-| **Ryan Campbell** | Team Member | [@RyanCampbell](https://github.com) |
+| **Ryan Campbell** | Team Member | [@RyanCampbell](https://github.com) | [mailto:rmc88514@marymount.edu]
 | **Mazin Abbas** | Team Member | [@MazinAbbas](https://github.com) |
 | **Jamison Chochrek** | Team Member | [@JamisonChochrek](https://github.com) |
 | **John Dowbachuk** | Team Member | [@JohnDowbachuk](https://github.com) |
