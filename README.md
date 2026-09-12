@@ -1,1 +1,93 @@
-# IT797_AI_Era_Project
+# Marymount University — IT797: The AI Era
+### Team Shannon — Fall 2026 Class Project Repository
+
+---
+
+## 📖 Overview
+
+This repository houses the collaborative work and deliverables of **Team Shannon** for **IT797: The AI Era** at **Marymount University** during the **Fall 2026** semester. 
+
+The project explores advanced artificial intelligence paradigms, practical implementations, and emerging challenges across the evolving AI landscape.
+
+---
+
+## 🎯 Problem Description
+
+Design a system that transmits information reliably over a noisy channel (e.g., a simulation of electromagnetic interference or signal loss).
+
+---
+
+## 🤖 AI Solution Focus
+
+**Error Correction and Robustness:** The AI must learn optimal encoding/decoding strategies to minimize the Bit Error Rate (BER).
+
+---
+
+## 👥 Team Shannon Members
+
+| Name | Role / Contributions | GitHub / Contact |
+| :--- | :--- | :--- |
+| **Ryan Campbell** | Team Member | [@RyanCampbell](https://github.com) |
+| **Mazin Abbas** | Team Member | [@MazinAbbas](https://github.com) |
+| **Jamison Chochrek** | Team Member | [@JamisonChochrek](https://github.com) |
+| **John Dowbachuk** | Team Member | [@JohnDowbachuk](https://github.com) |
+| **Meysam Tahmasebi** | Team Member | [@MeysamTahmasebi](https://github.com) |
+| **Dathan Knott** | Team Member | [@DathanKnott](https://github.com) |
+
+---
+
+## 📁 Repository Structure
+
+```text
+├── docs/               # Project documentation, proposal, and research notes
+├── src/                # Core source code, pipelines, and application logic
+├── notebooks/          # Exploratory data analysis (EDA) and experimental notebooks
+├── data/               # Datasets, benchmarks, and sample inputs (or download scripts)
+├── tests/              # Unit tests, integration tests, and validation scripts
+├── .gitignore          # Ignored files and build artifacts
+└── README.md           # Project overview and instructions
+```
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Python 3.10+ (or project-specified runtime)
+- Git
+
+### Installation & Setup
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/<organization-or-user>/it797-team-shannon.git
+   cd it797-team-shannon
+   ```
+
+2. **Set up a virtual environment:**
+   ```bash
+   python -m venv venv
+   source venv/bin/activate   # On Windows: venv\Scripts\activate
+   ```
+
+3. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+---
+
+## 📅 Milestones & Deliverables
+
+- [x] Project Initiation & Team Formation (Team Shannon)
+- [x] Topic Proposal & Problem Formulation
+- [ ] Literature Review & Baseline Implementation
+- [ ] Core Model / System Development
+- [ ] Evaluation, Benchmarking & Testing
+- [ ] Final Presentation & Project Report
+
+---
+
+## 📄 License & Academic Integrity
+
+This project is created for educational and research purposes as part of the graduate curriculum at Marymount University. All contributors adhere to the Marymount University Academic Integrity Code.
