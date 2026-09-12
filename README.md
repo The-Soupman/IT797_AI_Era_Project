@@ -25,14 +25,14 @@ Design a system that transmits information reliably over a noisy channel (e.g., 
 
 ## 👥 Team Shannon Members
 
-| Name | Role / Contributions | GitHub / Contact |
-| :--- | :--- | :--- |
-| **Ryan Campbell** | Team Member | [@RyanCampbell](https://github.com) | [Ryan Campbell](mailto:rmc88514@marymount.edu)
-| **Mazin Abbas** | Team Member | [@MazinAbbas](https://github.com) |
-| **Jamison Chochrek** | Team Member | [@JamisonChochrek](https://github.com) |
-| **John Dowbachuk** | Team Member | [@JohnDowbachuk](https://github.com) |
-| **Meysam Tahmasebi** | Team Member | [@MeysamTahmasebi](https://github.com) |
-| **Dathan Knott** | Team Member | [@DathanKnott](https://github.com) |
+| Name | Role / Contributions | GitHub / Contact | Email
+| :--- | :--- | :--- | :---
+| **Ryan Campbell** | Team Member | [@RyanCampbell](https://github.com) | [rmc88514@marymount.edu](mailto:rmc88514@marymount.edu)
+| **Mazin Abbas** | Team Member | [@MazinAbbas](https://github.com) | [mabbas@marymount.edu](mailto:mabbas@marymount.edu)
+| **Jamison Chochrek** | Team Member | [@JamisonChochrek](https://github.com) |[jchochre@marymount.edu](mailto:jchochre@marymount.edu)
+| **John Dowbachuk** | Team Member | [@JohnDowbachuk](https://github.com) |[jdowbach@marymount.edu](mailto:jdowbach@marymount.edu)
+| **Meysam Tahmasebi** | Team Member | [@MeysamTahmasebi](https://github.com) |[m0t82812@marymount.edu](mailto:m0t82812@marymount.edu)
+| **Dathan Knott** | Team Member | [@DathanKnott](https://github.com) |[d0k98102@marymount.edu](mailto:d0k98102@marymount.edu)
 
 ---
 
