@@ -30,7 +30,7 @@ Design a system that transmits information reliably over a noisy channel (e.g., 
 | **Ryan Campbell** | Team Member | [@The-Soupman](https://github.com/The-Soupman/) | [rmc88514@marymount.edu](mailto:rmc88514@marymount.edu)
 | **Mazin Abbas** | Team Member | [@MazinAbbas](https://github.com) | [mabbas@marymount.edu](mailto:mabbas@marymount.edu)
 | **Jamison Chochrek** | Team Member | [@JamisonChochrek](https://github.com) |[jchochre@marymount.edu](mailto:jchochre@marymount.edu)
-| **John Dowbachuk** | Team Member | [@JohnDowbachuk](https://github.com) |[jdowbach@marymount.edu](mailto:jdowbach@marymount.edu)
+| **John Dowbachuk** | Team Member | [@Jdowbachuk01](https://github.com/Jdowbachuk01/) |[jdowbach@marymount.edu](mailto:jdowbach@marymount.edu)
 | **Meysam Tahmasebi** | Team Member | [@sirmeysam](https://github.com/sirmeysam/) |[m0t82812@marymount.edu](mailto:m0t82812@marymount.edu)
 | **Dathan Knott** | Team Member | [@CyberKnott](https://github.com/CyberKnott/) |[d0k98102@marymount.edu](mailto:d0k98102@marymount.edu)
 
