@@ -27,12 +27,12 @@ Design a system that transmits information reliably over a noisy channel (e.g., 
 
 | Name | Role / Contributions | GitHub / Contact | Email
 | :--- | :--- | :--- | :---
-| **Ryan Campbell** | Team Member | [@The-Soupman](https://github.com) | [rmc88514@marymount.edu](mailto:rmc88514@marymount.edu)
+| **Ryan Campbell** | Team Member | [@The-Soupman](https://github.com/The-Soupman/) | [rmc88514@marymount.edu](mailto:rmc88514@marymount.edu)
 | **Mazin Abbas** | Team Member | [@MazinAbbas](https://github.com) | [mabbas@marymount.edu](mailto:mabbas@marymount.edu)
 | **Jamison Chochrek** | Team Member | [@JamisonChochrek](https://github.com) |[jchochre@marymount.edu](mailto:jchochre@marymount.edu)
 | **John Dowbachuk** | Team Member | [@JohnDowbachuk](https://github.com) |[jdowbach@marymount.edu](mailto:jdowbach@marymount.edu)
-| **Meysam Tahmasebi** | Team Member | [@sirmeysam](https://github.com) |[m0t82812@marymount.edu](mailto:m0t82812@marymount.edu)
-| **Dathan Knott** | Team Member | [@CyberKnott](https://github.com) |[d0k98102@marymount.edu](mailto:d0k98102@marymount.edu)
+| **Meysam Tahmasebi** | Team Member | [@sirmeysam](https://github.com/sirmeysam/) |[m0t82812@marymount.edu](mailto:m0t82812@marymount.edu)
+| **Dathan Knott** | Team Member | [@CyberKnott](https://github.com/CyberKnott/) |[d0k98102@marymount.edu](mailto:d0k98102@marymount.edu)
 
 ---
 
