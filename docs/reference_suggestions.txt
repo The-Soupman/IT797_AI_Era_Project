@@ -1,0 +1,32 @@
+Good evening, fellow Team Shannon members.
+Here are my suggestions on the theory behind our endeavor to create a medium to ensure we meet the assignment's objective. I know we are still working on whether to use network routing paths for best-path analysis or another form of channel analysis. During the course of my research on the fundamentals of theory utilized to ensure:
+-	Reliable information over a noisy channel
+-	AI to assist in optimal coding and decoding strategies
+-	The objective is to minimize the Bit Error Rate to improve the robustness of communication
+Some important fundamentals in determining and optimizing the channel for maximum efficiency with minimum Bit Error Rate (BER). 
+Initial Formulas for initial assessment (Perhaps employ these in the code for initialization)
+-	Shannon Capacity Theorem/limit C=B log2 (1+S/N) (C=channel capacity(BPS), B=bandwidth available for data(Hz), S=Received signal power, N=total channel noise).
+-	Shannon-Hartley Capacity Equation C=Blog2(1+S/N) (This will determine the upper speed for error-free communications. If we can keep this number below the threshold, it would result in a low error rate.
+-	
+(Team, I found some samples of Python that can poll some of the metrics on the network, which can release some of the metrics we would be looking for, such as BER across the network, which is a medium where maximum BER would be desired.) Here they are:
+Import psutil
+Nic_info = psutil.net_if_stats()  # Acquire network interface speed
+
+Ethernet_speed = nic_info[‘Ethernet’].speed  #Return link speed in Megabits
+
+Some other commands that we may be able to integrate include:
+Psutil.net_io_counters().bytes_recv # Baseline of received bytes
+We may be able to execute this command a few times to compare the speed results.
+
+These are just some of the materials I found during my research, but I am going to keep digging for more, including additional equations to further detail our team’s objectives.
+Assessment of the BER metrics must come from a WIRELESS NETWORK SOURCE
+Calculate Signal to Noise (S/N) & Received signal strength (RSSI)
+Python commands to determine metric numbers:
+import subprocess
+import re
+cmd_output = subprocess.check_output(“netsh wlan show interfaces”).decode()
+# Wireless network assessment 
+Signal_strength = re.search(r”Signal\s*:\s*(\d+)%”, cmd_output).group(1)
+
+Linux-based commands
+Cat /proc/net/wireless  # This command assesses the link to return quality, signal level, and noise floor in dBm.
