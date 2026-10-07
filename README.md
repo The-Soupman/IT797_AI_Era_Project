@@ -53,7 +53,7 @@ Design a system that transmits information reliably over a noisy channel (e.g., 
 ## 🚀 Getting Started
 
 ### Prerequisites
-- Python 3.10+ (or project-specified runtime)
+- Python 3.13.5+ (or project-specified runtime)
 - Git
 
 ### Installation & Setup
