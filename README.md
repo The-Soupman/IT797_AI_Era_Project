@@ -121,13 +121,13 @@ Dist(m)  | SNR(dB)  | Cap(Mbps)  | Derived BER  | Bit Err | Status   | Payload
 =========================================================================================================
 
 [CSV EXPORTER] Writing results to 'shannon_sim_results.csv'...
-[CSV EXPORTER] Successfully exporter 16 rows to shannon_sim_results.csv````
+[CSV EXPORTER] Successfully exporter 16 rows to shannon_sim_results.csv
 
 
 
 #### Modifying the Transmit Power and Pth Loss Exponent
 
-````=== Shannon Simulation Model ===
+=== Shannon Simulation Model ===
 
 [CONFIG MODULE] Setting up simulation parameters...
 [CONFIG MODULE] Current Freq: 2.4 GHz
@@ -161,7 +161,9 @@ Dist(m)  | SNR(dB)  | Cap(Mbps)  | Derived BER  | Bit Err | Status   | Payload
 =========================================================================================================
 
 [CSV EXPORTER] Writing results to 'shannon_sim_results.csv'...
-[CSV EXPORTER] Successfully exporter 16 rows to shannon_sim_results.csv````
+[CSV EXPORTER] Successfully exporter 16 rows to shannon_sim_results.csv
+
+````
 
 
 
