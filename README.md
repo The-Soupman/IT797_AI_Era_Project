@@ -79,7 +79,8 @@ Design a system that transmits information reliably over a noisy channel (e.g., 
 The script provide many default setting for a quick run through (and test) of the system. All values use the metric system.
 
 **Starting Distance** is assumed to be a point 1m.
-
+| Parameter | Description | Default Setting |
+| :--- | :--- | :--- 
 | **Minimum Distance** | is the minimum distance to begin calculations. | Default is 50m.
 | **Maximum Distance** | is maximum distance to calculate values for. | Default is 800m.
 | **Step Distance** | simulates reading a specific intervals between minimum and maximum.
