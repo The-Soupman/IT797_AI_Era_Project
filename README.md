@@ -80,6 +80,7 @@ The script provide many default setting for a quick run through (and test) of th
 
 **Starting Distance** is assumed to be a point 1m from the source. This is not configuratble.
 
+
 | Parameter | Description | Default Setting |
 | :--- | :--- | :--- 
 | **Minimum Distance** | is the minimum distance to begin calculations. | Default is 50m.
@@ -161,12 +162,24 @@ Dist(m)  | SNR(dB)  | Cap(Mbps)  | Derived BER  | Bit Err | Status   | Payload
 [CSV EXPORTER] Successfully exporter 16 rows to shannon_sim_results.csv
 
 ````
-
-### Note 
-Several tests have been run that seem to show all PASS or all FAIL. It is recommended to change the parameters to get a good mix from the simulation
-
 ### Output
 The script sends output directly to the screen AND to a CSV file on the system, "````shannon_sim_results.csv````". This file will capture the raw data for analysis, if desired: it will overwrite itself on each iteration.
+
+
+### Notes
+Several tests have been run that seem to show all PASS or all FAIL. It is recommended to change the parameters to get a good mix from the simulation.
+Two modules were added to provide additional capability and present advancements on Shannon's original work:
+
+#### Log Distance Path Loss
+Predicts a reduction in the signal strength as decreases with distance changes. Useful in indoor environments, with the premise of a drone in a stadium for example. For more information, see [Log-distance path loss model](https://en.wikipedia.org/wiki/Log-distance_path_loss_model).
+
+#### SNR-to-BER
+Computes the received signal strenght, Signal-to-Noise (SNR), and maps SNR ro a Bit Error Rate (BER) using BPSK/QPSK approximations.
+
+#### Shannon Capacity Calculation
+Computes the maximum theoretical channel capacity using the Shannon-Hartley Theorem: C= B * log2(1 + SNR)
+
+
 
 
 ---
