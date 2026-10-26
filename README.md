@@ -182,7 +182,7 @@ Computes the maximum theoretical channel capacity using the Shannon-Hartley Theo
 #### MatPlot
 The file ````'plot_simulation_results.py'````, can be executed to produce a graph based on the ````shannon_sim_results.csv````.
 
-![screenshot of graph]<img width="771" height="712" alt="image" src="https://github.com/user-attachments/assets/e3aa5166-c05e-426c-8a4d-4079da437236" />
+<img width="771" height="712" alt="image" src="https://github.com/user-attachments/assets/e3aa5166-c05e-426c-8a4d-4079da437236" />
 
 ---
 
