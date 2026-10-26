@@ -93,9 +93,8 @@ The script provide many default setting for a quick run through (and test) of th
 
 Changing different parameters will impact the results. For example:
 
-#### Using simply the default parameters:
-
-````=== Shannon Simulation Model ===
+````
+*******  Using simply the default parameters: *******
 
 [CONFIG MODULE] Setting up simulation parameters...
 [CONFIG MODULE] Current Freq: 2.4 GHz
@@ -125,9 +124,7 @@ Dist(m)  | SNR(dB)  | Cap(Mbps)  | Derived BER  | Bit Err | Status   | Payload
 
 
 
-#### Modifying the Transmit Power and Pth Loss Exponent
-
-=== Shannon Simulation Model ===
+******* Modifying the Transmit Power and PAth Loss Exponent *******
 
 [CONFIG MODULE] Setting up simulation parameters...
 [CONFIG MODULE] Current Freq: 2.4 GHz
@@ -165,10 +162,11 @@ Dist(m)  | SNR(dB)  | Cap(Mbps)  | Derived BER  | Bit Err | Status   | Payload
 
 ````
 
+### Note 
+Several tests have been run that seem to show all PASS or all FAIL. It is recommended to change the parameters to get a good mix from the simulation
 
-
-
-
+### Output
+The script sends output directly to the screen AND to a CSV file on the system, "````shannon_sim_results.csv````". This file will capture the raw data for analysis, if desired: it will overwrite itself on each iteration.
 
 
 ---
