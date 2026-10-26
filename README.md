@@ -78,7 +78,8 @@ Design a system that transmits information reliably over a noisy channel (e.g., 
 ### Using the script
 The script provide many default setting for a quick run through (and test) of the system. All values use the metric system.
 
-**Starting Distance** is assumed to be a point 1m.
+**Starting Distance** is assumed to be a point 1m from the source. This is not configuratble.
+
 | Parameter | Description | Default Setting |
 | :--- | :--- | :--- 
 | **Minimum Distance** | is the minimum distance to begin calculations. | Default is 50m.
@@ -89,6 +90,82 @@ The script provide many default setting for a quick run through (and test) of th
 | **Noise Floor** | is the amount of noise present in a channel with no signal present. | Default is -90 dBm.
 | **Bandwidth** | is the theoretical range of frequencies that can be transmitted (Shannon-Hartley). | Default is 20e6.
 | **Path Loss Exponent** | indicates how impactful obstacles, such as walls, concrete, etc., are in degrading the signal. | Default is 3.2.
+
+Changing different parameters will impact the results. For example:
+
+#### Using simply the default parameters:
+
+`=== Shannon Simulation Model ===
+
+[CONFIG MODULE] Setting up simulation parameters...
+[CONFIG MODULE] Current Freq: 2.4 GHz
+
+[CONFIG MODULE] Enter WiFi band: ('2.4' or '5', or press Enter to keep the default):
+Enter transmit power in dBm [0 - 30] (Default 12.0):
+Enter noise floor in dBm [-100 to -60] (Default: -90.0):
+Enter path loss exponent / obstacles [2.0 to 4.0] (Default 3.2):
+[CONFIG] Simulator configuration updated with valid parameters...
+
+[RUNNER] Starting simulation sweep from 50.0m to 800.0m...
+
+=========================================================================================================
+                 SIMULATION RESULTS SUMMARY RESULTS
+=========================================================================================================
+Dist(m)  | SNR(dB)  | Cap(Mbps)  | Derived BER  | Bit Err | Status   | Payload
+---------------------------------------------------------------------------------------------------------
+50.0     | 7.6      | 55.04      | 0.00035      | 1        | FAIL     | I've seen things you people wouldn't believe. Attack ships on fire off the shoulder of Orion. I watched C-beams glitter in the dark near the Tannhäuser Gate. All those moeents will be lost in time, like tears in rain. Time to die.
+100.0    | -2.0     | 14.00      | 0.13191      | 760      | FAIL     |
+                                                                        /ve�o�%o pHx.gs YOM P%gple$v-w�En'6!b5l9~e� AtPq+k"�h�@g*O� fi`h �ft 4m sKouldg�"nvpE2n H s!|rhe�K�Bqqms0flktteq y~ v(da6i"n%ap`|HdDTa�nh��}r%rbGaTd>a@}�rhos5!onm$�pS��mnm$fD$loqy �@t�oe)�h k� TEaRS0i�"�i�. Tim% �o@dne.
+...
+...
+=========================================================================================================
+
+[CSV EXPORTER] Writing results to 'shannon_sim_results.csv'...
+[CSV EXPORTER] Successfully exporter 16 rows to shannon_sim_results.csv`
+
+
+
+#### Modifying the Transmit Power and Pth Loss Exponent
+
+`=== Shannon Simulation Model ===
+
+[CONFIG MODULE] Setting up simulation parameters...
+[CONFIG MODULE] Current Freq: 2.4 GHz
+
+[CONFIG MODULE] Enter WiFi band: ('2.4' or '5', or press Enter to keep the default):
+Enter transmit power in dBm [0 - 30] (Default 12.0): 30
+Enter noise floor in dBm [-100 to -60] (Default: -90.0):
+Enter path loss exponent / obstacles [2.0 to 4.0] (Default 3.2): 2.75
+[CONFIG] Simulator configuration updated with valid parameters...
+
+[RUNNER] Starting simulation sweep from 50.0m to 800.0m...
+
+=========================================================================================================
+                 SIMULATION RESULTS SUMMARY RESULTS
+=========================================================================================================
+Dist(m)  | SNR(dB)  | Cap(Mbps)  | Derived BER  | Bit Err | Status   | Payload
+---------------------------------------------------------------------------------------------------------
+50.0     | 33.2     | 220.80     | 0.00000      | 0        | PASS     | I've seen things you people wouldn't believe. Attack ships on fire off the shoulder of Orion. I watched C-beams glitter in the dark near the Tannhäuser Gate. All those moments will be lost in time, like tears in rain. Time to die.
+100.0    | 25.0     | 165.88     | 0.00000      | 0        | PASS     | I've seen things you people wouldn't believe. Attack ships on fire off the shoulder of Orion. I watched C-beams glitter in the dark near the Tannhäuser Gate. All those moments will be lost in time, like tears in rain. Time to die.
+150.0    | 20.1     | 133.90     | 0.00000      | 0        | PASS     | I've seen things you people wouldn't believe. Attack ships on fire off the shoulder of Orion. I watched C-beams glitter in the dark near the Tannhäuser Gate. All those moments will be lost in time, like tears in rain. Time to die.
+200.0    | 16.7     | 111.40     | 0.00000      | 0        | PASS     | I've seen things you people wouldn't believe. Attack ships on fire off the shoulder of Orion. I watched C-beams glitter in the dark near the Tannhäuser Gate. All those moments will be lost in time, like tears in rain. Time to die.
+...
+...
+...
+450.0    | 7.0      | 51.70      | 0.00078      | 456      | FAIL     | I've seen things you people wouldn't believe. Attack ships on fire off the sho�lder of Orion. I watched C-beams glitter in the dark near the TannhäuserGate. All those moments will be lost in time, like tears in rain. Time to die.
+500.0    | 5.7      | 44.92      | 0.00311      | 8        | FAIL     | I've seen things you people woumdn't believe. Attack ships of fire off the shoulder of Orimn. I watched C-beams glitter in txe dark near0the Tannhäuser Gate. ALl dhose moments will be lost!in time, like tears in rain. Time to die.
+550.0    | 4.6      | 39.12      | 0.00820      | 12       | FAIL     | I've seen things you people wouldn't believe. Attack ships on fire"off the rhoulder of Orion> I watched C-beams glitte2 in the dark near dhe Tannhäuser GaTe. All those`mkments will be lost cn time, like taars in rain. Time to `ie.
+...
+...
+...
+=========================================================================================================
+
+[CSV EXPORTER] Writing results to 'shannon_sim_results.csv'...
+[CSV EXPORTER] Successfully exporter 16 rows to shannon_sim_results.csv`
+
+
+
+
 
 
 
