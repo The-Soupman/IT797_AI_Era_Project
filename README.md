@@ -179,7 +179,8 @@ Computes the received signal strenght, Signal-to-Noise (SNR), and maps SNR ro a 
 #### Shannon Capacity Calculation
 Computes the maximum theoretical channel capacity using the Shannon-Hartley Theorem: C= B * log2(1 + SNR)
 
-
+#### MatPlot
+The file ````'plot_simulation_results.py'````, can be executed to produce a graph based on the ````shannon_sim_results.csv````.
 
 
 ---
