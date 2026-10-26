@@ -75,6 +75,25 @@ Design a system that transmits information reliably over a noisy channel (e.g., 
    pip install -r requirements.txt
    ```
 
+### Using the script
+The script provide many default setting for a quick run through (and test) of the system. All values use the metric system.
+
+**Starting Distance** is assumed to be a point 1m.
+
+**Minimum Distance** is the minimum distance to begin calculations. Default is 50m.
+**Maximum Distance** is maximum distance to calculate values for. Default is 800m.
+**Step Distance** simulates reading a specific intervals between minimum and maximum.
+**Frequency** WiFi frequencies of 2.4 or 5GHz is accepted. Default is 2.4GHz.
+**Transmit Power** simulates the power used to transmit the signal. Default is 12 dBm.
+**Noise Floor** is the amount of noise present in a channel with no signal present. Default is -90 dBm.
+**Bandwidth** is the theoretical range of frequencies that can be transmitted. Shannon-HArtley. Default is 20e6.
+**Path Loss Exponent** indicates how impactful obstacles, such as walls, concrete, etc., are in degrading the signal. Default is 3.2.
+
+
+
+
+
+
 ---
 
 ## 📅 Milestones & Deliverables
@@ -82,7 +101,7 @@ Design a system that transmits information reliably over a noisy channel (e.g., 
 - [x] Project Initiation & Team Formation (Team Shannon)
 - [x] Topic Proposal & Problem Formulation
 - [ ] Literature Review & Baseline Implementation
-- [ ] Core Model / System Development
+- [x] Core Model / System Development
 - [ ] Evaluation, Benchmarking & Testing
 - [ ] Final Presentation & Project Report
 
